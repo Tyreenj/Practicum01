@@ -51,7 +51,6 @@ public class PersonReader {
                     String[] myArray = line.split(regex);
                     for (int j = 0; j < myArray.length/10; j++) {
                         for (int i = 0; i < myArray.length;) {
-                            int length = myArray[i].length();
                             out.printf("%-6s", myArray[i]);
                             out.printf("%-5s", myArray[i + 1]);
                             out.printf("%-11s", myArray[i + 2]);
